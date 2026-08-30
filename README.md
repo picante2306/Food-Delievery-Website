@@ -1,8 +1,10 @@
-# React + Vite
+Food Delivery Website — Admin Panel
+====================================
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Admin-facing frontend for a food delivery web application, originally developed during an internship at Ernst & Young. This repository contains the React admin panel used to manage the platform.
 
-Currently, two official plugins are available:
+Tech stack: React 18, Vite, React Router, Axios, React Toastify.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Status: This repo currently contains the admin frontend scaffold only (App, routing, and styling setup). The backend (Node.js/Express with MongoDB) and payment gateway integration built during the internship are not included in this repository.
+
+Getting started: run `npm install` followed by `npm run dev` to start the Vite dev server. Build for production with `npm run build`.
